@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 86" fill="none" stroke="#dfba80" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+  <rect width="100" height="86" fill="#201612" stroke="none"/><defs>
+  <g id="corne">
+    <path d="M50 21Q46 18 35 21C25 21 13 17 7 5Q6 21 21 27L30 30Q27 34 31 40L32 51Q32 55 39 61L38 69Q37 75 42 77L45 80L50 81"/>
+    <path d="M29 32Q18 28 10 33Q17 44 29 40M17 35l9 2M12 16Q16 23 30 25M36 25L33 29M35 32l5 4M35 41q3-1 6 3q-5 1-6-3" />
+    <path d="M36 49l6 9M44 46l1 12M42 66q2-2 5 1M43 69l2 2M42 76Q46 74 50 74M50 29l-4-4M45 31l-3-3"/>
+  </g>
+  </defs>
+  <use href="#corne"/><use href="#corne" transform="translate(100,0) scale(-1,1)"/>
+</svg>
